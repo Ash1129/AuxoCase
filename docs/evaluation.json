@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-31T21:43:14",
+ "generated_at": "2026-12-05T15:43:14",
  "live": "demo-v1",
  "metrics": {
   "rows": 5404,
@@ -16,8 +16,8 @@
   "ece": 0.0068,
   "k": 299,
   "validation_months": [
-   "2026-05",
-   "2026-06"
+   "2026-06",
+   "2026-07"
   ],
   "calibration_bins": [
    {
@@ -163,7 +163,7 @@
  },
  "success_by_month": [
   {
-   "month": "2025-06",
+   "month": "2025-07",
    "worked": 14,
    "demos": 6,
    "routed_share": 0.0,
@@ -171,7 +171,7 @@
    "within_24h": 0.5
   },
   {
-   "month": "2025-07",
+   "month": "2025-08",
    "worked": 463,
    "demos": 157,
    "routed_share": 0.0,
@@ -179,7 +179,7 @@
    "within_24h": 0.218
   },
   {
-   "month": "2025-08",
+   "month": "2025-09",
    "worked": 507,
    "demos": 174,
    "routed_share": 0.0,
@@ -187,7 +187,7 @@
    "within_24h": 0.243
   },
   {
-   "month": "2025-09",
+   "month": "2025-10",
    "worked": 497,
    "demos": 165,
    "routed_share": 0.0,
@@ -195,7 +195,7 @@
    "within_24h": 0.187
   },
   {
-   "month": "2025-10",
+   "month": "2025-11",
    "worked": 499,
    "demos": 160,
    "routed_share": 0.0,
@@ -203,7 +203,7 @@
    "within_24h": 0.22
   },
   {
-   "month": "2025-11",
+   "month": "2025-12",
    "worked": 494,
    "demos": 170,
    "routed_share": 0.0,
@@ -211,7 +211,7 @@
    "within_24h": 0.233
   },
   {
-   "month": "2025-12",
+   "month": "2026-01",
    "worked": 506,
    "demos": 176,
    "routed_share": 0.0,
@@ -219,7 +219,7 @@
    "within_24h": 0.206
   },
   {
-   "month": "2026-01",
+   "month": "2026-02",
    "worked": 500,
    "demos": 180,
    "routed_share": 0.0,
@@ -227,7 +227,7 @@
    "within_24h": 0.206
   },
   {
-   "month": "2026-02",
+   "month": "2026-03",
    "worked": 496,
    "demos": 185,
    "routed_share": 0.0,
@@ -235,7 +235,7 @@
    "within_24h": 0.228
   },
   {
-   "month": "2026-03",
+   "month": "2026-04",
    "worked": 491,
    "demos": 164,
    "routed_share": 0.0,
@@ -243,7 +243,7 @@
    "within_24h": 0.224
   },
   {
-   "month": "2026-04",
+   "month": "2026-05",
    "worked": 511,
    "demos": 178,
    "routed_share": 0.0,
@@ -251,7 +251,7 @@
    "within_24h": 0.204
   },
   {
-   "month": "2026-05",
+   "month": "2026-06",
    "worked": 493,
    "demos": 171,
    "routed_share": 0.0,
@@ -259,7 +259,7 @@
    "within_24h": 0.209
   },
   {
-   "month": "2026-06",
+   "month": "2026-07",
    "worked": 506,
    "demos": 186,
    "routed_share": 0.0,
@@ -267,7 +267,7 @@
    "within_24h": 0.192
   },
   {
-   "month": "2026-07",
+   "month": "2026-08",
    "worked": 67,
    "demos": 16,
    "routed_share": 0.0,
@@ -275,7 +275,7 @@
    "within_24h": 0.015
   },
   {
-   "month": "2026-08",
+   "month": "2026-09",
    "worked": 498,
    "demos": 306,
    "routed_share": 1.0,
@@ -283,7 +283,7 @@
    "within_24h": 0.641
   },
   {
-   "month": "2026-09",
+   "month": "2026-10",
    "worked": 491,
    "demos": 304,
    "routed_share": 1.0,
@@ -291,7 +291,7 @@
    "within_24h": 0.688
   },
   {
-   "month": "2026-10",
+   "month": "2026-11",
    "worked": 512,
    "demos": 265,
    "routed_share": 1.0,
@@ -299,7 +299,7 @@
    "within_24h": 0.615
   },
   {
-   "month": "2026-11",
+   "month": "2026-12",
    "worked": 1111,
    "demos": 622,
    "routed_share": 1.0,
@@ -307,7 +307,7 @@
    "within_24h": 0.887
   },
   {
-   "month": "2026-12",
+   "month": "2027-01",
    "worked": 1155,
    "demos": 669,
    "routed_share": 1.0,
@@ -315,7 +315,7 @@
    "within_24h": 0.892
   },
   {
-   "month": "2027-01",
+   "month": "2027-02",
    "worked": 1100,
    "demos": 629,
    "routed_share": 1.0,
@@ -453,8 +453,8 @@
      "output_tokens": 13001,
      "cost_usd": 0.3236,
      "priced": 17,
-     "first": "2026-10-31T00:31:51",
-     "last": "2026-10-31T14:04:55"
+     "first": "2026-12-04T18:31:51",
+     "last": "2026-12-05T08:04:55"
     },
     {
      "task": "outreach_email",
@@ -463,8 +463,8 @@
      "output_tokens": 4118,
      "cost_usd": 0.1498,
      "priced": 11,
-     "first": "2026-10-30T02:11:22",
-     "last": "2026-10-31T18:56:25"
+     "first": "2026-12-03T20:11:22",
+     "last": "2026-12-05T12:56:25"
     },
     {
      "task": "reply_triage",
@@ -473,8 +473,8 @@
      "output_tokens": 291,
      "cost_usd": 0.0149,
      "priced": 2,
-     "first": "2026-10-31T20:04:20",
-     "last": "2026-10-31T20:04:44"
+     "first": "2026-12-05T14:04:20",
+     "last": "2026-12-05T14:04:44"
     },
     {
      "task": "reason",
@@ -483,12 +483,12 @@
      "output_tokens": 40,
      "cost_usd": 0.0027,
      "priced": 1,
-     "first": "2026-10-31T16:35:27",
-     "last": "2026-10-31T16:35:27"
+     "first": "2026-12-05T10:35:27",
+     "last": "2026-12-05T10:35:27"
     }
    ],
-   "first": "2026-10-30T02:11:22",
-   "last": "2026-10-31T20:04:44",
+   "first": "2026-12-03T20:11:22",
+   "last": "2026-12-05T14:04:44",
    "draft_mean_cost": 0.01362,
    "drafts_priced": 11,
    "source": "metered per call by the Claude CLI, the same figure it reports to Revenium"
@@ -530,32 +530,26 @@
   },
   "months": [
    {
-    "month": "2025-07",
+    "month": "2025-08",
     "demos": 91,
     "via_sequence": 0,
     "period": "before"
    },
    {
-    "month": "2025-08",
+    "month": "2025-09",
     "demos": 170,
     "via_sequence": 0,
     "period": "before"
    },
    {
-    "month": "2025-09",
+    "month": "2025-10",
     "demos": 172,
     "via_sequence": 0,
     "period": "before"
    },
    {
-    "month": "2025-10",
-    "demos": 175,
-    "via_sequence": 0,
-    "period": "before"
-   },
-   {
     "month": "2025-11",
-    "demos": 164,
+    "demos": 175,
     "via_sequence": 0,
     "period": "before"
    },
@@ -567,78 +561,84 @@
    },
    {
     "month": "2026-01",
-    "demos": 189,
-    "via_sequence": 0,
-    "period": "before"
-   },
-   {
-    "month": "2026-02",
     "demos": 164,
     "via_sequence": 0,
     "period": "before"
    },
    {
+    "month": "2026-02",
+    "demos": 189,
+    "via_sequence": 0,
+    "period": "before"
+   },
+   {
     "month": "2026-03",
-    "demos": 188,
+    "demos": 164,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-04",
-    "demos": 173,
-    "via_sequence": 0,
-    "period": "before"
-   },
-   {
-    "month": "2026-05",
-    "demos": 168,
-    "via_sequence": 0,
-    "period": "before"
-   },
-   {
-    "month": "2026-06",
     "demos": 188,
     "via_sequence": 0,
     "period": "before"
    },
    {
+    "month": "2026-05",
+    "demos": 173,
+    "via_sequence": 0,
+    "period": "before"
+   },
+   {
+    "month": "2026-06",
+    "demos": 168,
+    "via_sequence": 0,
+    "period": "before"
+   },
+   {
     "month": "2026-07",
-    "demos": 82,
+    "demos": 188,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-08",
-    "demos": 231,
+    "demos": 82,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-09",
-    "demos": 302,
+    "demos": 231,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-10",
-    "demos": 298,
+    "demos": 302,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-11",
-    "demos": 515,
+    "demos": 298,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2026-12",
-    "demos": 664,
+    "demos": 515,
     "via_sequence": 0,
     "period": "before"
    },
    {
     "month": "2027-01",
+    "demos": 664,
+    "via_sequence": 0,
+    "period": "before"
+   },
+   {
+    "month": "2027-02",
     "demos": 661,
     "via_sequence": 0,
     "period": "before"
@@ -720,7 +720,7 @@
  "monitor": [
   {
    "id": 179,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "email",
    "n": 1,
    "demos": 0,
@@ -729,11 +729,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 180,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "events",
    "n": 2,
    "demos": 1,
@@ -742,11 +742,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 181,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "paid_ads",
    "n": 4,
    "demos": 0,
@@ -755,11 +755,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 182,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "referral",
    "n": 1,
    "demos": 0,
@@ -768,11 +768,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 183,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "webinar",
    "n": 6,
    "demos": 4,
@@ -781,11 +781,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 184,
-   "period": "2026-10",
+   "period": "2026-11",
    "channel": "website",
    "n": 18,
    "demos": 6,
@@ -794,11 +794,11 @@
    "lcl": null,
    "ucl": null,
    "flag": "held",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 185,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "email",
    "n": 109,
    "demos": 52,
@@ -807,11 +807,11 @@
    "lcl": 0.21984330715020473,
    "ucl": 0.4952851332167677,
    "flag": "ok",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 186,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "events",
    "n": 98,
    "demos": 59,
@@ -820,11 +820,11 @@
    "lcl": 0.2514341619354265,
    "ucl": 0.5483433890849818,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 187,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "paid_ads",
    "n": 160,
    "demos": 84,
@@ -833,11 +833,11 @@
    "lcl": 0.22601012928561345,
    "ucl": 0.4504223707143865,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 188,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "referral",
    "n": 64,
    "demos": 56,
@@ -846,11 +846,11 @@
    "lcl": 0.2998728744662969,
    "ucl": 0.674752125533703,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 189,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "webinar",
    "n": 79,
    "demos": 50,
@@ -859,11 +859,11 @@
    "lcl": 0.3043488440520936,
    "ucl": 0.6413777382263872,
    "flag": "ok",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 190,
-   "period": "2026-11",
+   "period": "2026-12",
    "channel": "website",
    "n": 600,
    "demos": 326,
@@ -872,11 +872,11 @@
    "lcl": 0.30780550321363326,
    "ucl": 0.4258561634530336,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 191,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "email",
    "n": 100,
    "demos": 56,
@@ -885,11 +885,11 @@
    "lcl": 0.21068714892273427,
    "ucl": 0.4976428510772654,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 192,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "events",
    "n": 90,
    "demos": 50,
@@ -898,11 +898,11 @@
    "lcl": 0.24515966212798462,
    "ucl": 0.5550092267609044,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 193,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "paid_ads",
    "n": 179,
    "demos": 94,
@@ -911,11 +911,11 @@
    "lcl": 0.22708868109893135,
    "ucl": 0.4384018216943647,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 194,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "referral",
    "n": 88,
    "demos": 80,
@@ -924,11 +924,11 @@
    "lcl": 0.32734735930623704,
    "ucl": 0.6470435497846719,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 195,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "webinar",
    "n": 66,
    "demos": 48,
@@ -937,11 +937,11 @@
    "lcl": 0.26991753026188786,
    "ucl": 0.6376097424653848,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 196,
-   "period": "2026-12",
+   "period": "2027-01",
    "channel": "website",
    "n": 634,
    "demos": 347,
@@ -950,11 +950,11 @@
    "lcl": 0.3112654141261484,
    "ucl": 0.4262323776719579,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 197,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "email",
    "n": 82,
    "demos": 44,
@@ -963,11 +963,11 @@
    "lcl": 0.19820373023054222,
    "ucl": 0.5156450502572627,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 198,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "events",
    "n": 86,
    "demos": 44,
@@ -976,11 +976,11 @@
    "lcl": 0.23951456937437915,
    "ucl": 0.5561900817884118,
    "flag": "ok",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 199,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "paid_ads",
    "n": 145,
    "demos": 71,
@@ -989,11 +989,11 @@
    "lcl": 0.22185682767792417,
    "ucl": 0.4578700688738001,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 200,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "referral",
    "n": 48,
    "demos": 38,
@@ -1002,11 +1002,11 @@
    "lcl": 0.2724985908384125,
    "ucl": 0.705405575828254,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 201,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "webinar",
    "n": 75,
    "demos": 62,
@@ -1015,11 +1015,11 @@
    "lcl": 0.3071570799835447,
    "ucl": 0.6532962533497886,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   },
   {
    "id": 202,
-   "period": "2027-01",
+   "period": "2027-02",
    "channel": "website",
    "n": 605,
    "demos": 347,
@@ -1028,7 +1028,7 @@
    "lcl": 0.31172612253712545,
    "ucl": 0.4295403237438666,
    "flag": "above",
-   "created_at": "2026-10-31T21:43:08"
+   "created_at": "2026-12-05T15:43:08"
   }
  ]
 }
